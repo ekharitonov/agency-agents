@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Arial, sans-serif">
+  <rect width="960" height="540" fill="#0f1115"/>
+  <text x="30" y="42" fill="#e8eaed" font-size="24" font-weight="bold">AI-конвейер проектирования (твой настоящий продукт)</text>
+  <text x="30" y="68" fill="#8a93a3" font-size="14">от ТЗ заказчика до производственного пакета — за дни, а не месяцы</text>
+
+  <!-- input -->
+  <rect x="30" y="110" width="180" height="70" rx="10" fill="#1c2430" stroke="#46566b" stroke-width="2"/>
+  <text x="120" y="140" fill="#e8eaed" font-size="14" text-anchor="middle" font-weight="bold">ТЗ заказчика</text>
+  <text x="120" y="160" fill="#8a93a3" font-size="12" text-anchor="middle">GPU, мощность, стойка,</text>
+  <text x="120" y="175" fill="#8a93a3" font-size="12" text-anchor="middle">расход хладагента</text>
+
+  <!-- arrow -->
+  <path d="M210 145 L250 145" stroke="#5b6b80" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- agents column -->
+  <g>
+    <rect x="250" y="100" width="230" height="60" rx="10" fill="#13202e" stroke="#2b4a6b" stroke-width="2"/>
+    <text x="365" y="125" fill="#9ecbff" font-size="14" text-anchor="middle" font-weight="bold">Агент-схемотехник / термо</text>
+    <text x="365" y="146" fill="#cdd3dc" font-size="12" text-anchor="middle">схема питания · тепловой бюджет</text>
+
+    <rect x="250" y="170" width="230" height="60" rx="10" fill="#13202e" stroke="#2b4a6b" stroke-width="2"/>
+    <text x="365" y="195" fill="#9ecbff" font-size="14" text-anchor="middle" font-weight="bold">Агент-генеративный дизайн</text>
+    <text x="365" y="216" fill="#cdd3dc" font-size="12" text-anchor="middle">геометрия каналов / разводка PCB</text>
+
+    <rect x="250" y="240" width="230" height="60" rx="10" fill="#13202e" stroke="#2b4a6b" stroke-width="2"/>
+    <text x="365" y="265" fill="#9ecbff" font-size="14" text-anchor="middle" font-weight="bold">Агент-симуляция (CFD/EMI)</text>
+    <text x="365" y="286" fill="#cdd3dc" font-size="12" text-anchor="middle">суррогатные модели, минуты</text>
+
+    <rect x="250" y="310" width="230" height="60" rx="10" fill="#1b2a1b" stroke="#3a6b3a" stroke-width="2"/>
+    <text x="365" y="335" fill="#9be89b" font-size="14" text-anchor="middle" font-weight="bold">Агент-конструктор (корпус)</text>
+    <text x="365" y="356" fill="#cdd3dc" font-size="12" text-anchor="middle">металл: гибка / фрезеровка</text>
+  </g>
+
+  <!-- loop arrow design<->sim -->
+  <path d="M365 230 C420 240 420 240 365 240" stroke="#3fb0d6" stroke-width="2" fill="none"/>
+  <text x="500" y="270" fill="#3fb0d6" font-size="12">итерации</text>
+  <text x="500" y="286" fill="#3fb0d6" font-size="12">дизайн ↔ симуляция</text>
+
+  <!-- integrator -->
+  <path d="M480 200 L560 200" stroke="#5b6b80" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="560" y="150" width="190" height="120" rx="10" fill="#241a2e" stroke="#6b4a8a" stroke-width="2"/>
+  <text x="655" y="180" fill="#d6b3ff" font-size="14" text-anchor="middle" font-weight="bold">Агент-ИНТЕГРАТОР</text>
+  <text x="655" y="205" fill="#cdd3dc" font-size="12" text-anchor="middle">согласует плату ↔ корпус:</text>
+  <text x="655" y="224" fill="#cdd3dc" font-size="12" text-anchor="middle">разъёмы ↔ вырезы,</text>
+  <text x="655" y="242" fill="#cdd3dc" font-size="12" text-anchor="middle">крепёж, тепло, объём</text>
+  <text x="655" y="262" fill="#a88fc0" font-size="11" text-anchor="middle">★ главный ров — этого нет в готовых</text>
+
+  <!-- output -->
+  <path d="M750 210 L800 210" stroke="#5b6b80" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="770" y="120" width="170" height="240" rx="10" fill="#1c2430" stroke="#46566b" stroke-width="2"/>
+  <text x="855" y="148" fill="#e8eaed" font-size="14" text-anchor="middle" font-weight="bold">Произв. пакет</text>
+  <g fill="#cdd3dc" font-size="12">
+    <text x="788" y="178">Электроника:</text>
+    <text x="796" y="198">• Gerber</text>
+    <text x="796" y="216">• BOM</text>
+    <text x="796" y="234">• Pick&amp;Place</text>
+    <text x="788" y="262">Металл:</text>
+    <text x="796" y="282">• DXF (раскрой)</text>
+    <text x="796" y="300">• STEP (3D)</text>
+    <text x="796" y="318">• PDF-чертежи</text>
+    <text x="788" y="346" fill="#3ad16b">→ на завод</text>
+  </g>
+
+  <!-- bottom note -->
+  <rect x="30" y="410" width="910" height="100" rx="10" fill="#13202e" stroke="#2b4a6b"/>
+  <text x="50" y="440" fill="#9ecbff" font-size="15" font-weight="bold">Почему это конкурентноспособно против Legrand / Vertiv / CoolIT:</text>
+  <text x="50" y="468" fill="#cdd3dc" font-size="14">Они продают каталог. Ты продаёшь КАСТОМ под конкретную стойку заказчика, спроектированный за дни,</text>
+  <text x="50" y="490" fill="#cdd3dc" font-size="14">с теплоотдачей выше каталожной (+20…60%) — в нишу, куда медленные гиганты не успевают зайти.</text>
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#5b6b80"/>
+    </marker>
+  </defs>
+</svg>

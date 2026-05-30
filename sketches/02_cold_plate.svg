@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" font-family="Arial, sans-serif">
+  <rect width="900" height="600" fill="#0f1115"/>
+  <text x="30" y="42" fill="#e8eaed" font-size="24" font-weight="bold">AI-оптимизированный Cold Plate для GPU (эскиз)</text>
+  <text x="30" y="68" fill="#8a93a3" font-size="14">Медь/алюминий · микроканалы, сгенерированные AI+CFD · прямой контакт с чипом (D2C)</text>
+
+  <!-- TOP VIEW -->
+  <text x="30" y="105" fill="#9ecbff" font-size="15" font-weight="bold">Вид сверху — топология каналов</text>
+
+  <!-- plate body -->
+  <rect x="60" y="120" width="380" height="300" rx="10" fill="#1a212b" stroke="#46566b" stroke-width="2"/>
+
+  <!-- inlet / outlet -->
+  <circle cx="100" cy="160" r="16" fill="#0c2a3a" stroke="#3fb0d6" stroke-width="3"/>
+  <text x="100" y="165" fill="#7fd6f0" font-size="12" text-anchor="middle">IN</text>
+  <circle cx="400" cy="160" r="16" fill="#3a1414" stroke="#d65b5b" stroke-width="3"/>
+  <text x="400" y="165" fill="#f0a0a0" font-size="12" text-anchor="middle">OUT</text>
+
+  <!-- chip footprint -->
+  <rect x="170" y="220" width="160" height="160" rx="4" fill="none" stroke="#9ecbff" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="250" y="405" fill="#9ecbff" font-size="12" text-anchor="middle">контур кристалла GPU</text>
+
+  <!-- bio-mimetic / branching microchannels -->
+  <g stroke="#3fb0d6" stroke-width="2" fill="none" opacity="0.9">
+    <path d="M100 176 C140 220 150 250 250 250"/>
+    <path d="M250 250 C300 250 330 230 360 220"/>
+    <!-- branching network -->
+    <path d="M250 250 L210 280 M250 250 L290 280 M250 250 L250 290"/>
+    <path d="M210 280 L190 320 M210 280 L230 320"/>
+    <path d="M290 280 L270 320 M290 280 L310 320"/>
+    <path d="M250 290 L250 340"/>
+    <path d="M190 320 L200 360 M230 320 L240 360 M270 320 L260 360 M310 320 L300 360"/>
+    <!-- collector to outlet -->
+    <path d="M200 360 C260 380 320 360 380 250 C390 220 395 190 400 176"/>
+  </g>
+  <g stroke="#d65b5b" stroke-width="1.2" fill="none" opacity="0.55">
+    <path d="M250 360 C320 360 360 300 384 200"/>
+  </g>
+
+  <text x="250" y="450" fill="#cdd3dc" font-size="12" text-anchor="middle">ветвящаяся (биомиметик) сеть каналов —</text>
+  <text x="250" y="468" fill="#cdd3dc" font-size="12" text-anchor="middle">равномерный теплосъём, минимум перепада давления</text>
+
+  <!-- CROSS SECTION -->
+  <text x="500" y="105" fill="#9ecbff" font-size="15" font-weight="bold">Разрез — микроканалы</text>
+  <rect x="500" y="120" width="360" height="120" fill="#2a3340" stroke="#46566b" stroke-width="2"/>
+  <!-- microchannel fins -->
+  <g fill="#0f1115">
+    <rect x="520" y="140" width="14" height="80"/><rect x="548" y="140" width="14" height="80"/>
+    <rect x="576" y="140" width="14" height="80"/><rect x="604" y="140" width="14" height="80"/>
+    <rect x="632" y="140" width="14" height="80"/><rect x="660" y="140" width="14" height="80"/>
+    <rect x="688" y="140" width="14" height="80"/><rect x="716" y="140" width="14" height="80"/>
+    <rect x="744" y="140" width="14" height="80"/><rect x="772" y="140" width="14" height="80"/>
+    <rect x="800" y="140" width="14" height="80"/><rect x="828" y="140" width="14" height="80"/>
+  </g>
+  <text x="680" y="262" fill="#8a93a3" font-size="12" text-anchor="middle">рёбра ~ толщины волоса · поток хладагента между ними</text>
+
+  <!-- chip + TIM under plate -->
+  <rect x="500" y="250" width="360" height="14" fill="#5b6b80"/>
+  <rect x="500" y="264" width="360" height="22" fill="#3a2b12"/>
+  <text x="680" y="279" fill="#e0c07a" font-size="11" text-anchor="middle">TIM + кристалл GPU (источник тепла 700–1500 Вт)</text>
+
+  <!-- metrics box -->
+  <rect x="500" y="320" width="360" height="240" rx="10" fill="#13202e" stroke="#2b4a6b"/>
+  <text x="520" y="350" fill="#9ecbff" font-size="15" font-weight="bold">Что даёт AI-дизайн (vs каталог):</text>
+  <g fill="#cdd3dc" font-size="14">
+    <text x="520" y="384">▲ теплоотвод:        +20…60%</text>
+    <text x="520" y="414">▼ перепад давления:  −до 38%</text>
+    <text x="520" y="444">▲ скорость дизайна:  10–50× (часы→минуты)</text>
+    <text x="520" y="474">• кастом под конкретный GPU/стойку</text>
+    <text x="520" y="504">• суррогатные модели вместо часов CFD</text>
+  </g>
+  <text x="520" y="540" fill="#6f7c8d" font-size="12">выход: STEP/чертёж → CNC-фрезеровка / 3D-печать металлом</text>
+
+  <!-- top view label of plate -->
+  <text x="250" y="140" fill="#6f7c8d" font-size="12" text-anchor="middle">медная плита</text>
+</svg>

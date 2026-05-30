@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="Arial, sans-serif">
+  <rect width="900" height="520" fill="#0f1115"/>
+  <text x="30" y="42" fill="#e8eaed" font-size="24" font-weight="bold">Smart PDU — 0U вертикальная стоечная рейка (эскиз)</text>
+  <text x="30" y="68" fill="#8a93a3" font-size="14">Экструдированный алюминиевый корпус · измерение по каждому выходу · сеть/мониторинг</text>
+
+  <!-- Vertical PDU body -->
+  <rect x="120" y="100" width="90" height="380" rx="8" fill="#1c2430" stroke="#3a4658" stroke-width="2"/>
+
+  <!-- Outlets -->
+  <g>
+    <!-- 12 outlets -->
+    <g fill="#11161d" stroke="#46566b" stroke-width="1.5">
+      <circle cx="150" cy="150" r="11"/><circle cx="180" cy="150" r="11"/>
+      <circle cx="150" cy="190" r="11"/><circle cx="180" cy="190" r="11"/>
+      <circle cx="150" cy="230" r="11"/><circle cx="180" cy="230" r="11"/>
+      <circle cx="150" cy="270" r="11"/><circle cx="180" cy="270" r="11"/>
+      <circle cx="150" cy="310" r="11"/><circle cx="180" cy="310" r="11"/>
+      <circle cx="150" cy="350" r="11"/><circle cx="180" cy="350" r="11"/>
+    </g>
+    <!-- per-outlet LED -->
+    <g fill="#3ad16b">
+      <rect x="146" y="166" width="8" height="3"/><rect x="176" y="166" width="8" height="3"/>
+      <rect x="146" y="206" width="8" height="3"/><rect x="176" y="206" width="8" height="3"/>
+      <rect x="146" y="246" width="8" height="3"/><rect x="176" y="246" width="8" height="3"/>
+    </g>
+  </g>
+
+  <!-- Display head -->
+  <rect x="118" y="392" width="94" height="48" rx="6" fill="#06210f" stroke="#2f8f4f" stroke-width="2"/>
+  <text x="165" y="414" fill="#3ad16b" font-size="13" text-anchor="middle" font-family="monospace">7.4 kW</text>
+  <text x="165" y="430" fill="#3ad16b" font-size="11" text-anchor="middle" font-family="monospace">208V 35.6A</text>
+
+  <!-- network ports -->
+  <rect x="138" y="452" width="22" height="16" fill="#11161d" stroke="#46566b"/>
+  <rect x="170" y="452" width="22" height="16" fill="#11161d" stroke="#46566b"/>
+  <text x="165" y="494" fill="#8a93a3" font-size="11" text-anchor="middle">2× Ethernet / RS-485</text>
+
+  <!-- Callouts -->
+  <g stroke="#5b6b80" stroke-width="1" fill="none">
+    <path d="M210 150 L300 130"/>
+    <path d="M212 270 L300 270"/>
+    <path d="M212 416 L300 416"/>
+    <path d="M212 460 L300 470"/>
+  </g>
+  <g fill="#cdd3dc" font-size="14">
+    <text x="310" y="134">C13/C19 розетки с реле: удалённое вкл/выкл и перезагрузка</text>
+    <text x="310" y="234" font-weight="bold" fill="#9ecbff">Измерительная плата (то, что проектирует AI):</text>
+    <text x="310" y="258">• шунты/датчики тока по КАЖДОМУ выходу</text>
+    <text x="310" y="282">• МК + АЦП, расчёт мощности/коэф. мощности</text>
+    <text x="310" y="306">• защита, балансировка фаз</text>
+    <text x="310" y="420">LCD/LED дисплей: ток, напряжение, kW по входу</text>
+    <text x="310" y="474">Сеть: SNMP / Modbus / Redfish — мониторинг и управление</text>
+  </g>
+
+  <!-- AI note -->
+  <rect x="310" y="330" width="540" height="60" rx="8" fill="#13202e" stroke="#2b4a6b"/>
+  <text x="326" y="354" fill="#9ecbff" font-size="13" font-weight="bold">AI-агенты проектируют:</text>
+  <text x="326" y="374" fill="#cdd3dc" font-size="13">схема → разводка измерит. платы → тепловой расчёт корпуса-рейки → Gerber + DXF профиля</text>
+</svg>
